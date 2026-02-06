@@ -75,7 +75,7 @@ SQL analysis queries
 
 Jupiter Notebook Documentation
 
-👉 Tableau Public: [Link]([url](https://public.tableau.com/app/profile/ekta.mangar/viz/BellabeatGoogleDataAnalyticsCaseStudy-2/Story1)) 
+👉 Tableau Public: [Link](https://public.tableau.com/app/profile/ekta.mangar/viz/BellabeatGoogleDataAnalyticsCaseStudy-2/Story1)
 
 ## 👤 Author
 
